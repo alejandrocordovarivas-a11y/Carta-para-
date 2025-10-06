@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta para Luanna 💌</title>
+  <style>
+    body {
+      background: linear-gradient(180deg, #ffd6e8, #ffb6c1);
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      position: relative;
+      width: 400px;
+      height: 250px;
+      perspective: 1000px;
+    }
+
+    .envelope {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: #ff9ebb;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 1s ease;
+      transform-style: preserve-3d;
+      cursor: pointer;
+    }
+
+    .envelope.open {
+      transform: rotateX(180deg);
+    }
+
+    .front, .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      backface-visibility: hidden;
+    }
+
+    .front {
+      background: linear-gradient(145deg, #ffb6c1, #ff9ebb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-size: 1.5em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .back {
+      background: #ffe6ee;
+      transform: rotateX(180deg);
+      overflow-y: auto;
+      padding: 20px;
+      box-sizing: border-box;
+      color: #333;
+      font-size: 0.95em;
+      line-height: 1.5em;
+      position: relative;
+    }
+
+    .buttons {
+      position: absolute;
+      bottom: -60px;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: white;
+    }
+
+    .open-btn {
+      background-color: #ff7aa8;
+    }
+
+    .open-btn:hover {
+      background-color: #ff4b8a;
+    }
+
+    .reset-btn {
+      background-color: #f8a5c2;
+    }
+
+    .reset-btn:hover {
+      background-color: #f078a0;
+    }
+
+    /* Scrollbar */
+    .back::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .back::-webkit-scrollbar-thumb {
+      background-color: #ff8cb5;
+      border-radius: 10px;
+    }
+
+    /* Sí / No buttons */
+    .yes-no {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .yes-no button {
+      padding: 10px 25px;
+      font-size: 1em;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .yes-btn {
+      background-color: #ff7aa8;
+    }
+
+    .yes-btn:hover {
+      background-color: #ff4b8a;
+    }
+
+    .no-btn {
+      background-color: #f8a5c2;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="envelope" id="envelope">
+      <div class="front">💌 Para Luanna 💌</div>
+      <div class="back">
+        <p>
+          Hola Luanna,<br><br>
+          Ante todo, espero que estés pasando un bonito cumpleaños. De verdad deseo que nada ni nadie te lo arruine, porque me imagino en tu lugar y fua, a mí tampoco me gustaría que algo me malogre un día tan especial. <br><br>
+
+          No sé si estoy exagerando, pero esta vez prefiero seguir mi instinto. Sé que llevamos hablando poco tiempo, pero admito que me hiciste sentir muchas cosas en tan poco. No sé si eso sea bueno o malo, pero es real. A pesar de la distancia, estas dos semanas me han parecido lentas, como si el reloj se hubiese rendido, aunque al mismo tiempo han sido de las mejores. Me siento cómodo contigo, hablar contigo me hace bien, y me encanta lo mucho que coincidimos, me gusta tu forma de ser. <br><br>
+
+          Aunque estés lejos, te he tomado un cariño sincero, tal vez demasiado rápido, pero lo siento así, porque hace mucho que no me pasaba algo distinto, algo que me saque de lo común. Sé que la malogré al desconfiar de la confianza que me diste, y no tengo excusas para eso. No puedo pensar solo en mí; esta vez me pasé. Lo único que me queda es aceptar mi error y cambiar esa parte. <br><br>
+
+          En mi cabeza pensé que callar era una forma de no hacerte sentir mal a pesar que lo sabías y yo lo sabía, pero en realidad solo estaba tapando algo que con tiempo se llega a saber. No suelo hacer eso, fue un impulso, uno de esos que aparecen sin aviso, y que esta vez me hizo actuar mal, me apenaría que solo esta sensación sea un punto final del discurso. <br><br>
+
+          No sé en qué momento pasaste de ser solo un mensaje en la pantalla a convertirte en esa ansia que me faltaba. Lo arruiné esta vez, pero te pienso con la misma intensidad con la que uno espera que algo bonito no se acabe tan pronto. Más que nada, me pesa haber hecho sentir mal a alguien tan genuina y buena como tú. <br><br>
+
+          No sé si todo esto esté destinado a algo más, a una relación quizás, pero si así fuera, no me negaría. Solo quiero que sepas que, de verdad, lo siento. Como dije, que llegue todo lo bueno para ti, y con ello se vaya todo lo que te cause pesar. Espero que no sea yo eso, y si me dieras una última oportunidad de, no sé, ver qué pasa en el futuro... solo si tú lo deseas, claro. 💗
+        </p>
+
+        <div class="yes-no">
+          <button class="yes-btn" onclick="celebrate()">Sí 💖</button>
+          <button class="no-btn" id="noBtn" onmouseover="moveNo()">No 😅</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="open-btn" onclick="openLetter()">Open</button>
+      <button class="reset-btn" onclick="resetLetter()">Reset</button>
+    </div>
+  </div>
+
+  <!-- Música romántica -->
+  <audio id="music" src="https://cdn.pixabay.com/download/audio/2022/02/23/audio_1b2db0d7de.mp3?filename=romantic-piano-ambient-110474.mp3"></audio>
+
+  <script>
+    const envelope = document.getElementById('envelope');
+    const music = document.getElementById('music');
+    const noBtn = document.getElementById('noBtn');
+
+    function openLetter() {
+      envelope.classList.add('open');
+      music.currentTime = 0;
+      music.play();
+    }
+
+    function resetLetter() {
+      envelope.classList.remove('open');
+      music.pause();
+      music.currentTime = 0;
+    }
+
+    // 🎉 Celebración al dar clic en "Sí"
+    function celebrate() {
+      for (let i = 0; i < 100; i++) {
+        const confetti = document.createElement("div");
+        confetti.style.position = "fixed";
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = Math.random() * 100 + "vh";
+        confetti.style.width = "6px";
+        confetti.style.height = "10px";
+        confetti.style.background = `hsl(${Math.random() * 360}, 100%, 75%)`;
+        confetti.style.opacity = "0.8";
+        confetti.style.transition = "transform 1s ease-out, opacity 1s ease-out";
+        document.body.appendChild(confetti);
+        setTimeout(() => {
+          confetti.style.transform = `translateY(${Math.random() * -200 - 500}px)`;
+          confetti.style.opacity = "0";
+        }, 100);
+        setTimeout(() => confetti.remove(), 2000);
+      }
+      alert("💫 Qué bonito que dijiste que sí 💖");
+    }
+
+    // 😅 Movimiento travieso del botón "No"
+    function moveNo() {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 100 - 50;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+</body>
+</html>
